@@ -1,0 +1,51 @@
+<div class="slider-container">
+  <label>1日の長さ: <span id="speedDisplay">24</span> 時間</label><br>
+  <input type="range" id="speedSlider" min="12" max="48" value="24">
+</div>
+
+<style>
+input[type=range] {
+  -webkit-appearance: none;
+  width: 90vw; /* 画面幅いっぱいに近く */
+  height: 15px; /* 太めに */
+  background: #fff; /* 白いバー */
+  border-radius: 10px;
+  outline: none;
+  margin: 20px 0;
+}
+
+/* スライダーのつまみ */
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 30px;
+  height: 30px;
+  background: #000; /* 黒いつまみ */
+  cursor: pointer;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  margin-top: -7.5px; /* バー中央に配置 */
+}
+
+/* Firefox */
+input[type=range]::-moz-range-thumb {
+  width: 30px;
+  height: 30px;
+  background: #000;
+  cursor: pointer;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+/* バーの下に出る線を消す */
+input[type=range]::-webkit-slider-runnable-track {
+  height: 15px;
+  background: #fff;
+  border-radius: 10px;
+}
+input[type=range]::-moz-range-track {
+  height: 15px;
+  background: #fff;
+  border-radius: 10px;
+}
+</style>
